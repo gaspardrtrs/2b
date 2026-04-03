@@ -1,0 +1,55 @@
+.concert-list {
+  max-width: 650px;
+  margin: 0 auto;
+}
+
+.concert-item {
+  display: flex;
+  gap: 20px;
+  padding: 20px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.concert-date {
+  background: #2563eb;
+  color: white;
+  text-align: center;
+  padding: 12px 16px;
+  border-radius: 4px;
+  width: 60px;
+}
+
+.concert-day {
+  display: block;
+  font-size: 24px;
+  font-family: 'Roboto', sans-serif;
+  font-weight: 700;
+}
+
+.concert-month {
+  display: block;
+  font-size: 12px;
+  font-family: 'Roboto', sans-serif;
+  font-weight: 700;
+  margin-top: 2px;
+}
+
+.concert-info h3 {
+  margin: 0 0 4px;
+  font-size: 18px;
+}
+
+.concert-info p {
+  color: #666;
+  font-size: 15px;
+  margin: 0;
+}
+
+@media (max-width: 500px) {
+  .concert-date {
+    padding: 10px 12px;
+  }
+  .concert-day {
+    font-size: 20px;
+  }
+}

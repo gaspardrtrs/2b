@@ -1,0 +1,102 @@
+@import url("components/navbar.css");
+@import url("components/banner.css");
+@import url("components/button.css");
+@import url("components/card.css");
+@import url("components/gallery.css");
+@import url("components/concert.css");
+@import url("components/form.css");
+
+body {
+  margin: 0;
+  font-family: 'Lora', serif;
+  color: #1a1a1a;
+  font-size: 16px;
+}
+
+h1, h2, h3 {
+  font-family: 'Roboto', sans-serif;
+  font-weight: bold;
+}
+
+a {
+  text-decoration: none;
+  color: #2563eb;
+}
+
+a:hover {
+  color: #1d4ed8;
+}
+
+img {
+  max-width: 100%;
+}
+
+.container {
+  width: 960px;
+  margin: 0 auto;
+}
+
+.text-center {
+  text-align: center;
+}
+
+.section {
+  padding: 50px 0;
+}
+
+.section-dark {
+  background: #111;
+  color: white;
+}
+
+.section-title {
+  font-size: 28px;
+  text-align: center;
+  margin-bottom: 8px;
+}
+
+.section-title-light {
+  color: white;
+}
+
+.section-subtitle {
+  font-size: 16px;
+  text-align: center;
+  color: #666;
+  margin-bottom: 40px;
+}
+
+.section-subtitle-light {
+  color: #888;
+}
+
+.footer {
+  background: #0a0a0a;
+  color: #888;
+  padding: 30px 0;
+}
+
+.footer strong {
+  color: white;
+}
+
+.footer-copy {
+  margin-top: 10px;
+  font-size: 13px;
+  color: #555;
+}
+
+@media (max-width: 960px) {
+  .container {
+    width: 90%;
+  }
+}
+
+@media (max-width: 500px) {
+  .container {
+    width: 95%;
+  }
+  .section-title {
+    font-size: 22px;
+  }
+}

@@ -1,0 +1,119 @@
+.form-reveal {
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.form-reveal summary {
+  list-style: none;
+}
+
+.form-reveal summary::-webkit-details-marker {
+  display: none;
+}
+
+.btn-open {
+  display: inline-block;
+  padding: 12px 24px;
+  font-family: 'Roboto', sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  color: white;
+  background-color: #2563eb;
+  border-radius: 4px;
+}
+
+.btn-open:hover {
+  background-color: #1d4ed8;
+  color: white;
+}
+
+.form-reveal[open] .btn-open {
+  display: none;
+}
+
+.contact-form {
+  margin-top: 24px;
+  text-align: left;
+}
+
+.form-row {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.form-input {
+  padding: 12px;
+  width: 100%;
+  font-family: 'Lora', serif;
+  font-size: 15px;
+  background: #1a1a1a;
+  color: white;
+  border: 1px solid #333;
+  border-radius: 4px;
+}
+
+.form-input::placeholder {
+  color: #555;
+}
+
+.contact-form textarea {
+  margin-bottom: 12px;
+}
+
+.form-label {
+  color: #ccc;
+  font-family: 'Roboto', sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.form-checks {
+  margin-bottom: 16px;
+}
+
+.form-checks label {
+  display: block;
+  padding: 10px 14px;
+  margin-bottom: 6px;
+  background: #1a1a1a;
+  border: 1px solid #333;
+  border-radius: 4px;
+  color: #ccc;
+  font-size: 14px;
+}
+
+.form-checks label:hover {
+  border-color: #2563eb;
+}
+
+.form-checks input {
+  margin-right: 8px;
+}
+
+.btn-send {
+  width: 100%;
+  padding: 12px;
+  background-color: #2563eb;
+  font-family: 'Roboto', sans-serif;
+  font-weight: 700;
+  font-size: 14px;
+  color: white;
+  border: none;
+  border-radius: 4px;
+}
+
+.btn-send:hover {
+  background-color: #1d4ed8;
+}
+
+@media (max-width: 500px) {
+  .form-row {
+    flex-direction: column;
+    gap: 0;
+  }
+  .form-row .form-input {
+    margin-bottom: 12px;
+  }
+}
